@@ -5,7 +5,9 @@ Wild West Gold: [https://bit.ly/wildwestgoldTR](https://bit.ly/wildwestgoldTR)
 ## Oyunun Teması ve Grafikleri
 
 Wild West Gold, kovboy temalı bir slot oyunudur ve bu temayı muhteşem grafiklerle başarıyla yansıtır. Oyunun arka planı, vahşi batının güneşte parlayan çöl manzarasıyla doludur. Makaralardaki semboller, altın madencileri, kovboylar, atlar ve altın madeni işçileri gibi tema ile uyumlu görsellerle süslenmiştir. Bu grafikler, oyunculara oyunun atmosferini tam anlamıyla hissettirir.
-Oyunun Kuralları
+
+## Oyunun Kuralları
+
 Wild West Gold, beş makaralı ve üç sıralı bir video slot oyunudur. Oyuncular, bahislerini yapmadan önce makaralara dönecekleri jeton miktarını seçerler. Ardından, "Spin" düğmesine tıklanarak oyun başlar. Kazançlı kombinasyonları oluşturmak için belirli sembollerin belirli bir sıraya gelmesi gerekir.
 •	Wild Sembol: Vahşi sembol, diğer sembollerin yerine geçebilir ve kazançlı kombinasyonları tamamlamak için kullanılabilir.
 •	Scatter Sembol: Üç veya daha fazla scatter sembolü, ücretsiz dönüşlerin tetikleyicisidir.
